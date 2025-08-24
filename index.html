@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR CRACKERS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Top section -->
+    <div class="announcement-bar">
+        <div class="announcement-container">
+            <div class="announcement-content">
+                <span>Delivery in 2-4 business days</span>
+            </div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-text">RR CRACKERS</div>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Shop</a>
+                <a href="#" class="nav-link">About Us</a>
+                <a href="#" class="nav-link">Safety Tips</a>
+                <a href="#" class="nav-link">Contact Us</a>
+            </nav>
+            <div class="nav-icons">
+                <i class="fas fa-search nav-icon"></i>
+                <i class="fas fa-envelope nav-icon"></i>
+                <div class="cart-icon-container">
+                    <i class="fas fa-shopping-cart nav-icon cart-icon" id="cartIcon"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+                <button class="price-list-btn">Get Price List</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Panel -->
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3>Shopping Cart</h3>
+            <button class="close-cart" id="closeCart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        
+        <div class="cart-summary">
+            <div class="cart-totals">
+                <div class="total-row">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">₹0.00</span>
+                </div>
+                <div class="total-row">
+                    <span>Shipping:</span>
+                    <span id="shipping">₹50.00</span>
+                </div>
+                <div class="total-row total">
+                    <span>Total:</span>
+                    <span id="total">₹50.00</span>
+                </div>
+            </div>
+            
+            <div class="cart-actions">
+                <button class="clear-cart-btn" id="clearCart">Clear Cart</button>
+                <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+            </div>
+        </div>
+        
+        <div class="empty-cart" id="emptyCart">
+            <i class="fas fa-shopping-cart"></i>
+            <p>Your cart is empty</p>
+            <button class="continue-shopping-btn" id="continueShopping">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Main Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Premium-Grade Fireworks at Factory Prices</h1>
+            <p class="hero-subtitle">Every cracker is safety-checked and quality-certified.</p>
+            <button class="shop-now-btn">SHOP NOW</button>
+        </div>
+    </section>
+    <section class="experience">
+        <div class="experience-container">
+            <div class="experience-header">
+                <i class="fas fa-star star-icon"></i>
+                <h2 class="experience-title">Experience Before You Order</h2>
+                <i class="fas fa-star star-icon"></i>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image sky-shots"></div>
+                    <h3 class="product-name">Sky Shots</h3>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image sparklers"></div>
+                    <h3 class="product-name">Sparklers</h3>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image rocket"></div>
+                    <h3 class="product-name">Rocket</h3>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image single-shot"></div>
+                    <h3 class="product-name">Single Shot</h3>
+                </div>
+            </div>
+            <div class="view-all-container">
+                 <button class="view-all-btn">View All</button>
+            </div>
+         </div>
+     </section>
+
+     <!-- Shop by Collection Section -->
+     <section class="shop-collection">
+        <div class="collection-container">
+            <div class="collection-header">
+                <i class="fas fa-star collection-star"></i>
+                <h2 class="collection-title">Shop by Collection</h2>
+                <i class="fas fa-star collection-star"></i>
+            </div>
+             
+            <div class="collection-grid">
+                <div class="collection-card">
+                    <div class="starburst-border">
+                        <div class="collection-image day-time"></div>
+                    </div>
+                    <h3 class="collection-name">Day Time Crackers</h3>
+                    <p class="collection-count">114 products</p>
+                </div>
+                 
+                <div class="collection-card">
+                    <div class="starburst-border">
+                         <div class="collection-image night-time">
+        
+                         </div>
+                     </div>
+                     <h3 class="collection-name">Night Time Crackers</h3>
+                     <p class="collection-count">250 products</p>
+                 </div>
+                 
+                 <div class="collection-card">
+                     <div class="starburst-border">
+                         <div class="collection-image kids">
+                             
+                         </div>
+                     </div>
+                     <h3 class="collection-name">Kids</h3>
+                     <p class="collection-count">94 products</p>
+                 </div>
+                 
+                 <div class="collection-card">
+                     <div class="starburst-border">
+                         <div class="collection-image family">
+                             
+                         </div>
+                     </div>
+                     <h3 class="collection-name">Family</h3>
+                     <p class="collection-count">119 products</p>
+                 </div>
+                 
+                 <div class="collection-card">
+                     <div class="starburst-border">
+                         <div class="collection-image gift-box">
+                             
+                         </div>
+                     </div>
+                     <h3 class="collection-name">Gift Box</h3>
+                     <p class="collection-count">55 products</p>
+                 </div>
+             </div>
+             
+                           <div class="shop-all-container">
+                  <button class="shop-all-btn">Shop All</button>
+              </div>
+          </div>
+      </section>
+
+      <!-- New Arrivals Section -->
+      <section class="new-arrivals">
+          <div class="arrivals-container">
+              <div class="arrivals-header">
+                  <i class="fas fa-star arrivals-star"></i>
+                  <h2 class="arrivals-title">New Arrivals</h2>
+                  <i class="fas fa-star arrivals-star"></i>
+              </div>
+              
+              <div class="arrivals-grid">
+                  <div class="arrival-card">
+                      <div class="product-image-container">
+                          <div class="product-image sparkler-product">
+                              <div class="sparkler-boxes">
+                                  <div class="sparkler-box yellow">10<br>Colour</div>
+                                  <div class="sparkler-box green">Paradise<br>Green</div>
+                                  <div class="sparkler-box light-green">Paradise<br>Green</div>
+                                  <div class="sparkler-box red">Red<br>Sparklers</div>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="product-info">
+                          <h3 class="product-title">10 CM Crackling Sparklers</h3>
+                          <p class="product-packaging">[5 BOX] (10 Pcs)</p>
+                          <div class="pricing">
+                              <span class="original-price">₹400.00</span>
+                              <span class="discounted-price">₹80.00</span>
+                          </div>
+                          <button class="add-to-cart-btn" 
+                                  data-name="10 CM Crackling Sparklers" 
+                                  data-price="80.00" 
+                                  data-packaging="[5 BOX] (10 Pcs)">Add to cart</button>
+                      </div>
+                  </div>
+                  
+                  <div class="arrival-card">
+                      <div class="product-image-container">
+                          <div class="product-image sparkler-product">
+                              <div class="sparkler-boxes">
+                                  <div class="sparkler-box yellow">10<br>Colour</div>
+                                  <div class="sparkler-box green">Paradise<br>Green</div>
+                                  <div class="sparkler-box light-green">Paradise<br>Green</div>
+                                  <div class="sparkler-box red">Red<br>Sparklers</div>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="product-info">
+                          <h3 class="product-title">10 CM Crackling Sparklers</h3>
+                          <p class="product-packaging">[5 BOX] (10 Pcs)</p>
+                          <div class="pricing">
+                              <span class="original-price">₹400.00</span>
+                              <span class="discounted-price">₹80.00</span>
+                          </div>
+                          <button class="add-to-cart-btn" 
+                                  data-name="10 CM Crackling Sparklers" 
+                                  data-price="80.00" 
+                                  data-packaging="[5 BOX] (10 Pcs)">Add to cart</button>
+                      </div>
+                  </div>
+                  
+                  <div class="arrival-card">
+                      <div class="product-image-container">
+                          <div class="product-image sparkler-product">
+                              <div class="sparkler-boxes">
+                                  <div class="sparkler-box yellow">10<br>Colour</div>
+                                  <div class="sparkler-box green">Paradise<br>Green</div>
+                                  <div class="sparkler-box light-green">Paradise<br>Green</div>
+                                  <div class="sparkler-box red">Red<br>Sparklers</div>
+                              </div>
+                          </div>
+                      </div>
+                      <div class="product-info">
+                          <h3 class="product-title">10 CM Crackling Sparklers</h3>
+                          <p class="product-packaging">[5 BOX] (10 Pcs)</p>
+                          <div class="pricing">
+                              <span class="original-price">₹400.00</span>
+                              <span class="discounted-price">₹80.00</span>
+                          </div>
+                          <button class="add-to-cart-btn" 
+                                  data-name="10 CM Crackling Sparklers" 
+                                  data-price="80.00" 
+                                  data-packaging="[5 BOX] (10 Pcs)">Add to cart</button>
+                      </div>
+                                         </div>
+               </div>
+           </div>
+       </section>
+       <section class="trusted-wrapper">
+
+        <!-- Top Row -->
+        <div class="trusted-row">
+          <!-- Left Content -->
+          <div class="trusted-content">
+            <h2>Your Trusted Crackers Supplier </h2>
+            <div class="underline"></div>
+            <p>From dazzling garlands to sky-filling aerial shots - we make every moment unforgettable.</p>
+      
+            <div class="card-container">
+              <div class="card">
+                <h3>10+</h3>
+                <p>Years of Experience</p>
+              </div>
+              <div class="card">
+                <h3>250+</h3>
+                <p>Cracker Types</p>
+              </div>
+              <div class="card">
+                <h3>100%</h3>
+                <p>Customer Satisfaction</p>
+              </div>
+              <div class="card">
+                <h3>4.9 </h3>
+                <p>Customer Ratings</p>
+              </div>
+            </div>
+      
+            <button class="explore-btn">Explore Our Collection</button>
+          </div>
+      
+          <!-- Right Image -->
+          <div class="trusted-img">
+            <img src="https://media.istockphoto.com/id/2178393402/photo/young-family-celebrating-diwali-festival-at-home.jpg?s=612x612&w=0&k=20&c=CJaItLlszNW2tiVObzjdA9yGRmBGR0yWgK_YVnKfymo=" alt="Family Celebrating" />
+          </div>
+        </div>
+      
+        <!-- Bottom Row -->
+        <div class="trusted-row bottom-row">
+          <!-- Left Image -->
+          <div class="trusted-img">
+            <img src="https://media.istockphoto.com/id/1181159321/photo/india-crackers-being-sold-in-a-roadside-stall-like-toy-guns.jpg?s=2048x2048&w=is&k=20&c=4lIpGRCp758NFWYY2WtG53gQD1RwFs7JJUg0lFuyUNA=" alt="Shop Image" />
+          </div>
+      
+          <!-- Right Content -->
+          <div class="trusted-content">
+            <h2>RR Crackers </h2>
+            <p>Celebrating Every Moment with Light & Joy</p>
+            <p>
+              We're proud to be a trusted name in the crackers industry—delivering high-quality
+              fireworks for every celebration. From flower pots and rockets to sparklers and
+              electric crackers, we offer a wide range of fireworks made with safe, certified materials.
+            </p>
+    
+      
+            <button class="explore-btn">View All</button>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- care section -->
+      <section class="care-section">
+        <div class="care-header">
+          <h2> Celebrate with Care </h2>
+          <p>Simple steps for a safe, bright, and colorful celebration.</p>
+        </div>
+      
+        <div class="care-container">
+          <!-- DO Column -->
+          <div class="care-box do-box">
+            <h3>DO</h3>
+            <ul>
+              <li>Keep a fire extinguisher nearby</li>
+              <li>Use protective eyewear</li>
+              <li>Light one cracker at a time</li>
+              <li>Supervise children closely</li>
+              <li>Keep a bucket of water nearby</li>
+            </ul>
+          </div>
+      
+          <!-- DON'T Column -->
+          <div class="care-box dont-box">
+            <h3>DON'T</h3>
+            <ul>
+              <li>Never light crackers indoors</li>
+              <li>Never hold crackers in your hand</li>
+              <li>Never relight a dud cracker</li>
+              <li>Never allow children to light crackers alone</li>
+              <li>Never light crackers under the influence</li>
+            </ul>
+            
+          </div>
+        </div>
+      </section>
+      
+
+      <section class="testimonial-section">
+        <h2>Over 50,000+ Families Celebrated Safely with RR Crackers</h2>
+      
+        <div class="testimonial-slider">
+          <!-- Single Testimonial -->
+          <div class="testimonial active">
+            <p class="product">120 Royal Multi Color Shots</p>
+            <div class="stars"></div>
+            <p class="review">
+              “Everything arrived safely and on time! The packing was top-notch, 
+              and the crackers were exactly as shown on the website. 
+              Loved the sparkler set especially!”
+            </p>
+            <div class="reviewer">
+              <div>
+                <h4>Rohit M</h4>
+                <p>Coimbatore, Tamil Nadu</p>
+              </div>
+            </div>
+          </div>
+       <!-- Trusted Brands Section -->
+       <section class="trusted-brands">
+           <div class="brands-container">
+               <h2 class="brands-title">Trusted Brands We Deal With</h2>
+               <div class="brands-grid">
+                   <div class="brand-card">
+                       <div class="brand-logo standard">
+                           <span>STANDARD</span>
+                       </div>
+                   </div>
+                   <div class="brand-card">
+                       <div class="brand-logo bluestar">
+                           <span>BLUESTAR FIREWORKS</span>
+                       </div>
+                   </div>
+                   <div class="brand-card">
+                       <div class="brand-logo asok">
+                           <span>Asok Sparklers</span>
+                       </div>
+                   </div>
+                   <div class="brand-card">
+                       <div class="brand-logo asian">
+                           <span>ASIAN SPARKLERS</span>
+                       </div>
+                   </div>
+                   <div class="brand-card">
+                       <div class="brand-logo vanitha">
+                           <span>VANITHA</span>
+                       </div>
+                   </div>
+               </div>
+           </div>
+       </section>
+
+       <!-- Service Features Section -->
+       <section class="service-features">
+           <div class="features-container">
+               <div class="feature-card">
+                   <div class="feature-icon">
+                       <i class="fas fa-phone"></i>
+                   </div>
+                   <h3 class="feature-title">24/7 Call & Order</h3>
+                   <div class="feature-content">
+                       <p>+91 999999999</p>
+                       <p>+91 888888888</p>
+                       <p>+91 777777777</p>
+                   </div>
+               </div>
+               
+               <div class="feature-card">
+                   <div class="feature-icon">
+                       <i class="fas fa-truck"></i>
+                   </div>
+                   <h3 class="feature-title">Pan India Delivery</h3>
+                   <p class="feature-description">Express shipping across India, right to your doorstep.</p>
+               </div>
+               
+               <div class="feature-card">
+                   <div class="feature-icon">
+                       <i class="fas fa-gift"></i>
+                   </div>
+                   <h3 class="feature-title">Festival Ready Packaging</h3>
+                   <p class="feature-description">Beautiful, damage-proof delivery guaranteed.</p>
+               </div>
+               
+               <div class="feature-card">
+                   <div class="feature-icon">
+                       <i class="fas fa-shield-alt"></i>
+                   </div>
+                   <h3 class="feature-title">Secure payment</h3>
+                   <p class="feature-description">UPI, Credit/Debit Card, Netbanking - all options accepted.</p>
+               </div>
+           </div>
+       </section>
+
+       <!-- Footer Section -->
+       <footer class="footer">
+           <div class="footer-container">
+               <!-- Left Column - Scan to pay -->
+               <div class="footer-column scan-pay">
+                   <h3>Pay to this number</h3>
+                   <div class="pay-card">
+                       
+                       <p class="phone-number">9879879879</p>
+                   </div>
+               </div>
+               
+               <!-- Middle Columns -->
+               <div class="footer-column">
+                   <h3>COMPANY</h3>
+                   <ul class="footer-links">
+                       <li><a href="#">About us</a></li>
+                       <li><a href="#">Contact</a></li>
+                       <li><a href="#">Stores</a></li>
+                   </ul>
+               </div>
+               
+               <div class="footer-column">
+                   <h3>COLLECTIONS</h3>
+                   <ul class="footer-links">
+                       <li><a href="#">Day Time Crackers</a></li>
+                       <li><a href="#">Night Time Crackers</a></li>
+                       <li><a href="#">Kids Collection</a></li>
+                       <li><a href="#">Gift Boxes</a></li>
+                   </ul>
+               </div>
+               
+               <div class="footer-column">
+                   <h3>SUPPORT</h3>
+                   <ul class="footer-links">
+                       <li><a href="#">Refund Policy</a></li>
+                       <li><a href="#">Privacy Policy</a></li>
+                       <li><a href="#">Shipping Policy</a></li>
+                       <li><a href="#">Terms of Service</a></li>
+                   </ul>
+               </div>
+               
+               <!-- Right Column - Subscribe -->
+               <div class="footer-column subscribe">
+                   <h3>SUBSCRIBE TO OUR EMAILS</h3>
+                   <p class="subscribe-description">Subscribe to receive all our updates and offers, and get a 10% discount on your first purchase.</p>
+                   <div class="subscribe-form">
+                       <input type="email" placeholder="Email" class="email-input">
+                       <button class="subscribe-btn">
+                           <i class="fas fa-arrow-right"></i>
+                       </button>
+                   </div>
+                   <p class="terms-text">By subscribing you agree to the Terms of Use & Privacy Policy.</p>
+                   <div class="social-icons">
+                       <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                       <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                       <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                   </div>
+               </div>
+           </div>
+       </footer>
+       
+       <script src="app.js"></script>
+</body>
+</html> 
